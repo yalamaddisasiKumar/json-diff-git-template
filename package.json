@@ -1,0 +1,32 @@
+{
+  "name": "json-diff-git-template",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepare": "husky"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yalamaddisasiKumar/json-diff-git-template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/yalamaddisasiKumar/json-diff-git-template/issues"
+  },
+  "homepage": "https://github.com/yalamaddisasiKumar/json-diff-git-template#readme",
+  "description": "A template project configured with Husky and Prettier to automatically sort and format JSON files for cleaner git diffs.",
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "^3.7.4",
+    "prettier-plugin-sort-json": "^4.1.1"
+  },
+  "lint-staged": {
+    "**/*.json": [
+      "prettier --write"
+    ]
+  }
+}
